@@ -1,0 +1,38 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/activity.py
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'charan22-eng/charan22-eng' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public activity and render artwork
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py
+      - name: Publish changed graphics
+        run: |
+          git add assets/activity*.svg assets/snake*.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh contribution calendar and public project stats"
+            git push origin HEAD:main
+          fi
