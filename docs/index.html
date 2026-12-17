@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Charan Resmai · Engineering portfolio</title>
+<meta name="description" content="Backend systems, developer tools and applied AI projects by Sri Charan Resmai, Hyderabad.">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 5%;max-width:1240px;background:#faf8f3;color:#192c36;font:17px/1.55 system-ui,sans-serif}
+a,button{color:#00635f;font-weight:600;text-underline-offset:4px}a:hover{color:#a3401e}
+nav,footer,.filters{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+nav{padding:24px 0;font-size:15px}nav strong{margin-right:auto}
+img{width:100%;display:block;border-radius:14px}header{margin:36px 0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;margin:14px 0}
+h1{font-size:clamp(42px,6vw,78px);letter-spacing:-.045em}h2{font-size:32px}
+p{max-width:70ch}header p{font-size:clamp(18px,2vw,22px);margin:12px 0}
+small{color:#8d401e;font:600 13px/1.6 monospace}
+main{display:grid;grid-template-columns:1fr 1fr;gap:0 42px}
+article,aside{border-top:1px solid #a8b6b5;padding:30px 0;display:flex;flex-direction:column}
+[hidden]{display:none}footer{margin-top:auto;font-size:15px}
+button{font:inherit;cursor:pointer;border:1px solid #00635f;background:transparent;border-radius:25px;padding:7px 16px}
+button[aria-pressed=true],button:hover{background:#005953;color:white}.filters{gap:8px;margin-bottom:24px}
+aside{padding-bottom:60px}aside p{margin-top:0}
+@media(max-width:720px){main{grid-template-columns:1fr}nav strong{width:100%}nav{gap:12px}button{font-size:14px;padding:6px 10px}h2{font-size:28px}}
+</style>
+<nav><strong>Hyderabad, India</strong><a href="https://github.com/charan22-eng">GitHub</a><a href="https://www.linkedin.com/in/sri-charan-rao/">LinkedIn</a><a href="mailto:resmaisricharan1@gmail.com">Email</a><a href="Sri-Charan-Resmai.pdf">Résumé ↗</a></nav>
+<img src="hyderabad.webp" alt="A coding desk overlooking Charminar at sunset">
+<header><small>VNR VJIET &nbsp; / &nbsp; INFORMATION TECHNOLOGY</small>
+<h1>Sri Charan Resmai</h1>
+<p>I build backend systems and tools for people who need to check their work, from developers reviewing a merge to planners updating a construction schedule.</p>
+<p>Seeking software engineering and forward-deployed engineering internships.</p></header>
+<div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true" data-view="">All projects</button><button aria-pressed="false" data-view="systems">Systems</button><button aria-pressed="false" data-view="field">Field integration</button></div>
+<main>
+<article data-focus="systems">
+<small>01 &nbsp; / &nbsp; Rust, Kafka, OpenSearch</small>
+<h2>Replayable Log Pipeline</h2>
+<p>Preserved raw log bytes so operators can compare parser versions and rebuild a corrected search index. Reconciled 1,730,929 admissions across storage and search in 15 minutes. Measured 1,923 events/s against a 2,000 target and tracked skipped requests separately.</p>
+<footer><a href="https://github.com/charan22-eng/replayable-log-pipeline">Source code</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md">Benchmark audit ↗</a></footer></article>
+<article data-focus="field">
+<small>02 &nbsp; / &nbsp; Python, SQLite, Primavera P6</small>
+<h2>SiteSync</h2>
+<p>Mapped field reports to schedule activities, routed uncertain matches to a planner and built an offline check for schedule exports and supporting photos. Recovered 16 of 17 known links with no incorrect recommendations on 24 synthetic reports. All seven ambiguous cases went to review.</p>
+<footer><a href="https://github.com/charan22-eng/SiteSync">Source code</a><a href="https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace">Try the demo ↗</a></footer></article>
+<article data-focus="systems field">
+<small>03 &nbsp; / &nbsp; Node.js, Git, PostgreSQL</small>
+<h2>Respro</h2>
+<p>Used trial Git merges to distinguish conflicting changes from pull requests that simply edit the same file. Invalidated stale file comparisons when a peer changed or closed while preserving valid merge results. Tested against SQLite and PostgreSQL in CI.</p>
+<footer><a href="https://github.com/charan22-eng/Respro">Source code</a><a href="https://github.com/charan22-eng/Respro/blob/main/server/test/forecastCoverage.test.js">Regression tests ↗</a></footer></article>
+<article data-focus="field">
+<small>04 &nbsp; / &nbsp; FastAPI, Qdrant, SQLite</small>
+<h2>Permission-Aware Multi-Tenant RAG</h2>
+<p>Scoped retrieval to signed tenant, user and role claims and checked permissions before sending text to a generator. Tested 36 signed requests across three tenants. No unauthorized passage reached the simulated generator, and six empty permission cases skipped generation.</p>
+<footer><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG">Source code</a><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py">Access tests ↗</a></footer></article>
+<article data-focus="systems field">
+<small>05 &nbsp; / &nbsp; Java, Spring Boot, Kafka</small>
+<h2>API Latency Monitor</h2>
+<p>Streamed API response times to a Python service and flagged unusual observations with Isolation Forest. The dashboard shows observed anomalies. Predicting future outages would require labeled incidents and a forecast window.</p>
+<footer><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System">Source code</a><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System/actions">Verification ↗</a></footer></article>
+<article data-focus="systems">
+<small>06 &nbsp; / &nbsp; TypeScript, WebRTC</small>
+<h2>Peer/Link</h2>
+<p>Transferred files directly between browsers with AES-GCM chunk encryption and a WebSocket relay fallback. A final hash check lets the receiver verify the assembled file.</p>
+<footer><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer">Source code</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer#-security-model">Security model ↗</a></footer></article>
+</main>
+<aside><small>COLLABORATION</small><h2>Kala Vaani</h2><p>What happens when a shopper buys from multiple artisans in one checkout? I contributed changes that split orders by seller and check inventory.</p><a href="https://github.com/Revanth-432/Kala-Vaani/pull/1">Read the merged pull request ↗</a></aside>
+<script>
+const filters=document.querySelector('.filters')
+filters.hidden=false
+filters.addEventListener('click',event=>{
+ const button=event.target.closest('button')
+ if(!button)return
+ for(const item of filters.children)item.setAttribute('aria-pressed',String(item===button))
+ for(const project of document.querySelectorAll('article'))project.hidden=!project.dataset.focus.includes(button.dataset.view)
+})
+</script>
+</html>
