@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="432" viewBox="0 0 420 432" role="img">
-<title>21 public repos, 2 stars. Past year: 68 contributions, streak 1 days, best 5 days. Python: 8, TypeScript: 4, JavaScript: 2, C: 1, HTML: 1, Rust: 1</title>
+<title>21 public repos, 2 stars. Past year: 82 contributions, streak 1 days, best 5 days. Python: 8, TypeScript: 4, C: 1, HTML: 1, Java: 1, Other: 2</title>
 <defs><linearGradient id="night" x2="1" y2="1">
 <stop stop-color="#0d0e2b"/><stop offset=".65" stop-color="#1b1c46"/><stop offset="1" stop-color="#382451"/>
 </linearGradient></defs>
@@ -7,12 +7,12 @@
 
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff4dd">
 <text x="22" y="36" font-size="23" fill="#fff4dd" font-weight="700" text-anchor="start">GitHub stats</text>
-<text x="398" y="35" font-size="16" fill="#c1c8ef" font-weight="500" text-anchor="end">16 Dec 2026</text>
+<text x="398" y="35" font-size="16" fill="#c1c8ef" font-weight="500" text-anchor="end">17 Dec 2026</text>
 <text x="70" y="91" font-size="37" fill="#56efd3" font-weight="700" text-anchor="middle">21</text>
 <text x="70" y="117" font-size="16" fill="#c1c8ef" font-weight="500" text-anchor="middle">Public repos</text>
 <text x="210" y="91" font-size="37" fill="#ffc26c" font-weight="700" text-anchor="middle">2</text>
 <text x="210" y="117" font-size="16" fill="#c1c8ef" font-weight="500" text-anchor="middle">Stars earned</text>
-<text x="350" y="91" font-size="37" fill="#ff8275" font-weight="700" text-anchor="middle">68</text>
+<text x="350" y="91" font-size="37" fill="#ff8275" font-weight="700" text-anchor="middle">82</text>
 <text x="350" y="117" font-size="16" fill="#c1c8ef" font-weight="500" text-anchor="middle">Contributions</text>
 <rect x="22" y="140" width="376" height="1" fill="#414169" rx="0"/>
 <g transform="translate(26 165) scale(3)"><path fill="#ff8275" d="M6 0h3v3h2v2h2v4h2V7h2v4h1v6h-2v2h-2v2H4v-2H2v-2H0v-7h2V7h2v3h2V6h2V3H6Z"/><path fill="#ffc26c" d="M9 9h2v4h2v2h1v4h-2v2H6v-2H4v-4h2v-2h1v3h2Z"/></g><text x="100" y="182" font-size="29" fill="#ffc26c" font-weight="700" text-anchor="start">1 day</text>
@@ -30,22 +30,22 @@
 <rect x="210" y="327" width="11" height="11" fill="#ff8275" rx="2"/>
 <text x="231" y="338" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">TypeScript</text>
 <text x="370" y="338" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">4</text>
-<rect x="287" y="293" width="41" height="13" fill="#ffc26c" rx="3"/>
+<rect x="287" y="293" width="19" height="13" fill="#ffc26c" rx="3"/>
 <rect x="22" y="360" width="11" height="11" fill="#ffc26c" rx="2"/>
-<text x="43" y="371" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">JavaScript</text>
-<text x="182" y="371" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">2</text>
-<rect x="331" y="293" width="19" height="13" fill="#ac97ff" rx="3"/>
+<text x="43" y="371" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">C</text>
+<text x="182" y="371" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">1</text>
+<rect x="309" y="293" width="19" height="13" fill="#ac97ff" rx="3"/>
 <rect x="210" y="360" width="11" height="11" fill="#ac97ff" rx="2"/>
-<text x="231" y="371" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">C</text>
+<text x="231" y="371" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">HTML</text>
 <text x="370" y="371" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">1</text>
-<rect x="353" y="293" width="19" height="13" fill="#60baff" rx="3"/>
+<rect x="331" y="293" width="19" height="13" fill="#60baff" rx="3"/>
 <rect x="22" y="393" width="11" height="11" fill="#60baff" rx="2"/>
-<text x="43" y="404" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">HTML</text>
+<text x="43" y="404" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">Java</text>
 <text x="182" y="404" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">1</text>
-<rect x="375" y="293" width="19" height="13" fill="#ef9ccc" rx="3"/>
+<rect x="353" y="293" width="41" height="13" fill="#ef9ccc" rx="3"/>
 <rect x="210" y="393" width="11" height="11" fill="#ef9ccc" rx="2"/>
-<text x="231" y="404" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">Rust</text>
-<text x="370" y="404" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">1</text>
+<text x="231" y="404" font-size="17" fill="#fff4dd" font-weight="600" text-anchor="start">Other</text>
+<text x="370" y="404" font-size="17" fill="#c1c8ef" font-weight="600" text-anchor="end">2</text>
 
 </g>
 </svg>
