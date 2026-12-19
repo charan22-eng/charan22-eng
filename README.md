@@ -7,26 +7,28 @@
 
 # Sri Charan Resmai
 
-I build backend systems, developer tools and applied AI applications. My projects help teams recover logs after a parser bug, turn field reports into schedule updates and reproduce Git merge conflicts.
+I build backend systems and applied AI tools. I’m interested in how teams recover from mistakes, whether that means replaying logs after a parser bug or tracing a schedule update to the original field report.
 
-I study Information Technology at **VNR VJIET, Hyderabad** and I’m looking for **software engineering and forward-deployed engineering internships**.
+I study Information Technology at **VNR VJIET, Hyderabad** and am seeking **software development (SDE) and forward-deployed engineering (FDE) internships**.
 
-[Portfolio](https://charan22-eng.github.io/charan22-eng/) · [Email me](mailto:resmaisricharan1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sri-charan-rao/) · [Résumé (PDF)](https://github.com/charan22-eng/charan22-eng/blob/main/docs/Sri-Charan-Resmai.pdf) · [Project directory](https://github.com/charan22-eng/charan22-eng/blob/main/PROJECTS.md)
+[Portfolio](https://charan22-eng.github.io/charan22-eng/) · [Résumé (PDF)](https://charan22-eng.github.io/charan22-eng/Sri-Charan-Resmai.pdf) · [Email](mailto:resmaisricharan1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sri-charan-rao/) · [Project directory](https://github.com/charan22-eng/charan22-eng/blob/main/PROJECTS.md)
 
-## Engineering highlights
+## Engineering results
 
-| Project | What I checked |
+| Project | What I measured |
 | --- | --- |
-| [Log replay](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md) | The archive and search index reconciled **1,730,929 admitted events** in a 15-minute benchmark. Throughput reached 1,923 of the targeted 2,000 events/s. |
-| [SiteSync](https://github.com/charan22-eng/SiteSync/blob/main/scripts/evaluate.py) | On **24 synthetic reports**, the system recovered 16 of 17 known links with zero incorrect recommendations and held seven reports for review. |
-| [Respro](https://github.com/charan22-eng/Respro/actions/runs/50118333673) | **32 backend tests** passed locally. CI also verified SQLite, PostgreSQL, the web build and the container. |
-| [Retrieval access](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py) | Across **36 signed test requests** spanning three tenants, no unauthorized text reached the simulated generator. |
+| [Replayable Log Pipeline](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md) | The archive and search index reconciled **1,730,929 admissions** from a 15-minute run. Precompiling templates cut median encoding time by **31.1%** in a [separate benchmark](https://github.com/charan22-eng/replayable-log-pipeline#diagnosing-generator-pressure). |
+| [SiteSync](https://github.com/charan22-eng/SiteSync/blob/main/samples/evaluation_results.json) | On **120 synthetic reports**, the matcher recovered 67 of 77 known links with no wrong recommendations. It sent all 43 cases requiring review to review. |
+| [Respro](https://github.com/charan22-eng/Respro/blob/main/docs/merge-benchmark.md) | Trial merges matched Git on **100 Flask merge replays**, identifying 16 conflicts. A shared-file rule raised 11 false alarms. |
+| [Permission-aware RAG](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/eval/ranking.json) | MiniLM retrieved the reference in the top five for **58 of 60** answerable questions. A second tenant received zero passages across 70 checks. |
+| [API Latency Monitor](https://github.com/charan22-eng/Api-Failure-Prediction-System/blob/main/ml-service/evaluation.json) | On **1,200 synthetic readings**, a slowdown threshold reduced false alerts from 64 to 4. Precision reached 98.67% while recall fell to 68.52%. |
+| [Peer/Link](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts) | **Five browser tests** passed in Edge and [Chromium](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50514682738), covering downloaded bytes, ZIP contents, resume, corrupt data and storage failure. |
 
 ## Selected projects
 
 ### [Replayable Log Pipeline](https://github.com/charan22-eng/replayable-log-pipeline) · Rust, Kafka, OpenSearch
 
-When a parser misreads a field, analysts need a way to correct past results. This pipeline preserves the original bytes so they can compare two parser versions on the same events and publish a corrected dataset.
+When a parser misreads a field, analysts need a way to correct past results. This pipeline preserves the original bytes so they can compare two parser versions on the same events and publish a corrected dataset. I added [Prometheus and Grafana monitoring](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/monitoring.md) to track archive lag, failed jobs and dropped messages.
 
 [Watch the demo (1m 55s)](https://github.com/charan22-eng/replayable-log-pipeline/releases/download/v0.2.0/demo.mp4) · [Read the benchmark and recovery tests](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/validation.md) · [View the console](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/images/console.png)
 
@@ -39,7 +41,7 @@ When a parser misreads a field, analysts need a way to correct past results. Thi
 
 ### [SiteSync](https://github.com/charan22-eng/SiteSync) · Python, SQLite, Primavera P6
 
-Field supervisors describe progress in diaries and spreadsheets. Planners need dates against specific activities. SiteSync applies clear updates to a local schedule, routes ambiguous reports to a planner and keeps each decision linked to its source.
+Field supervisors describe progress in diaries and spreadsheets. Planners need dates against specific activities. SiteSync applies clear updates to a local schedule, routes ambiguous reports to a planner and keeps each decision linked to its source. For Hindi and mixed-language notes, supplying an activity ID improved matching from 3/12 to 12/12 in paired tests.
 
 [Try the demo](https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace) · [Walk through a sample project](https://github.com/charan22-eng/SiteSync#demonstrate-the-field-to-schedule-workflow) · [Explore the P6 integration tests](https://github.com/charan22-eng/SiteSync/blob/main/tests/test_p6_pilot.py)
 
@@ -51,7 +53,7 @@ Two pull requests can touch the same file and still merge cleanly. Respro runs a
 
 ### [Permission-Aware Multi-Tenant RAG](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG) · FastAPI, Qdrant, SQLite
 
-Two employees can ask the same question and have different access rights. I use signed identity claims to scope retrieval and check permissions before any passage reaches the generator.
+Two employees can ask the same question and have different access rights. I use signed identity claims to scope retrieval and check permissions before any passage reaches the generator. In 36 signed test requests across three tenants, no unauthorized text reached the simulated generator.
 
 [Inspect the access matrix](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG#isolation-results) · [Read the tests](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py)
 

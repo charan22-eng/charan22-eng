@@ -21,45 +21,84 @@ button{font:inherit;cursor:pointer;border:1px solid #00635f;background:transpare
 button[aria-pressed=true],button:hover{background:#005953;color:white}.filters{gap:8px;margin-bottom:24px}
 aside{padding-bottom:60px}aside p{margin-top:0}
 @media(max-width:720px){main{grid-template-columns:1fr}nav strong{width:100%}nav{gap:12px}button{font-size:14px;padding:6px 10px}h2{font-size:28px}}
+
+.result{display:flex;align-items:center;gap:14px;margin:8px 0 2px}
+.result strong{font:600 clamp(26px,3vw,38px)/1.15 Georgia,serif;color:#00635f;white-space:nowrap;letter-spacing:-.035em}
+.result span{font-size:14px;line-height:1.35;max-width:19ch}
+article p{margin:14px 0}details{margin:0 0 22px}
+summary{cursor:pointer;color:#00635f;font-weight:600;font-size:15px}
+details p{font-size:16px;border-left:2px solid #b3cdc3;padding-left:15px}
+article footer{gap:10px 18px}article h2{overflow-wrap:anywhere}
+article{min-width:0}article small{letter-spacing:.02em}
+header p{font-size:clamp(17px,1.7vw,21px)}header p:last-child{font-size:16px}
+@media(max-width:440px){.result{flex-wrap:wrap;gap:6px 12px}.result span{max-width:none}header{margin:22px 0}article{padding:24px 0}}
 </style>
 <nav><strong>Hyderabad, India</strong><a href="https://github.com/charan22-eng">GitHub</a><a href="https://www.linkedin.com/in/sri-charan-rao/">LinkedIn</a><a href="mailto:resmaisricharan1@gmail.com">Email</a><a href="Sri-Charan-Resmai.pdf">Résumé ↗</a></nav>
-<img src="hyderabad.webp" alt="A coding desk overlooking Charminar at sunset">
+<img src="hyderabad.webp" alt="Sri Charan Resmai — Backend systems and applied AI. A coding desk overlooking Charminar at sunset.">
 <header><small>VNR VJIET &nbsp; / &nbsp; INFORMATION TECHNOLOGY</small>
-<h1>Sri Charan Resmai</h1>
-<p>I build backend systems and tools for people who need to check their work, from developers reviewing a merge to planners updating a construction schedule.</p>
-<p>Seeking software engineering and forward-deployed engineering internships.</p></header>
-<div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true" data-view="">All projects</button><button aria-pressed="false" data-view="systems">Systems</button><button aria-pressed="false" data-view="field">Field integration</button></div>
-<main>
+<h1>Engineering projects</h1>
+<p>I build backend systems and applied AI tools for developers and field teams. My work ranges from replaying logs after a parser change to matching a supervisor’s notes to a construction schedule.</p>
+<p>Seeking software development (SDE) and forward-deployed engineering (FDE) internships.</p></header>
+<div class="filters" role="group" aria-label="Filter projects by role" hidden>
+<button aria-pressed="true" data-view="">All projects</button>
+<button aria-pressed="false" data-view="systems">SDE · Systems</button>
+<button aria-pressed="false" data-view="field">FDE · Field integration</button>
+</div>
+<main aria-label="Engineering projects">
 <article data-focus="systems">
 <small>01 &nbsp; / &nbsp; Rust, Kafka, OpenSearch</small>
-<h2>Replayable Log Pipeline</h2>
-<p>Preserved raw log bytes so operators can compare parser versions and rebuild a corrected search index. Reconciled 1,730,929 admissions across storage and search in 15 minutes. Measured 1,923 events/s against a 2,000 target and tracked skipped requests separately.</p>
-<footer><a href="https://github.com/charan22-eng/replayable-log-pipeline">Source code</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md">Benchmark audit ↗</a></footer></article>
+<h2><a href="https://github.com/charan22-eng/replayable-log-pipeline" style="color:inherit;font-weight:inherit;text-decoration:none">Replayable Log Pipeline</a></h2>
+<div class="result"><strong>1,730,929</strong><span>admitted events reconciled</span></div>
+<p>A parser bug can distort historical search results. I preserved raw log bytes so analysts can replay the same events with two parser versions and compare the output.</p>
+<details><summary>How I tested it</summary>
+<p>In a 15-minute run, the archive and OpenSearch each recorded the full admission count after the queue drained. The pipeline admitted 1,923 events/s against a 2,000 target. The injector skipped 69,071 requests, and search visibility p95 was 5.18 seconds.</p><p>I precompiled payload templates and added Prometheus and Grafana monitoring. In a separate eight-round benchmark, median encoding time for 100,000 payloads fell from 763.50 to 526.03 ms (31.1%). End-to-end throughput has yet to be remeasured.</p></details>
+<footer><a href="https://github.com/charan22-eng/replayable-log-pipeline">Code</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md">Benchmark audit ↗</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/monitoring.md">Monitoring guide ↗</a></footer>
+</article>
 <article data-focus="field">
 <small>02 &nbsp; / &nbsp; Python, SQLite, Primavera P6</small>
-<h2>SiteSync</h2>
-<p>Mapped field reports to schedule activities, routed uncertain matches to a planner and built an offline check for schedule exports and supporting photos. Recovered 16 of 17 known links with no incorrect recommendations on 24 synthetic reports. All seven ambiguous cases went to review.</p>
-<footer><a href="https://github.com/charan22-eng/SiteSync">Source code</a><a href="https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace">Try the demo ↗</a></footer></article>
+<h2><a href="https://github.com/charan22-eng/SiteSync" style="color:inherit;font-weight:inherit;text-decoration:none">SiteSync</a></h2>
+<div class="result"><strong>67 / 77</strong><span>known schedule links recovered</span></div>
+<p>Field reports often leave out activity codes. I built a review queue for uncertain matches and an offline verifier for Primavera P6 schedules, approved reports and supporting photos.</p>
+<details><summary>How I tested it</summary>
+<p>On 120 synthetic reports, SiteSync made 67 correct recommendations and no wrong ones. It held all 43 cases that required review, plus 10 linkable reports. Precision was 100% and recall was 87.0%.</p><p>The biggest gap was language. With no ID, only 3 of 12 Hindi or mixed-language notes matched. Adding IDs to the same notes raised that to 12 of 12. That makes activity IDs a useful field to capture during onboarding.</p></details>
+<footer><a href="https://github.com/charan22-eng/SiteSync">Code</a><a href="https://github.com/charan22-eng/SiteSync/blob/main/samples/evaluation_results.json">Evaluation results ↗</a><a href="https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace">Try SiteSync ↗</a></footer>
+</article>
 <article data-focus="systems field">
 <small>03 &nbsp; / &nbsp; Node.js, Git, PostgreSQL</small>
-<h2>Respro</h2>
-<p>Used trial Git merges to distinguish conflicting changes from pull requests that simply edit the same file. Invalidated stale file comparisons when a peer changed or closed while preserving valid merge results. Tested against SQLite and PostgreSQL in CI.</p>
-<footer><a href="https://github.com/charan22-eng/Respro">Source code</a><a href="https://github.com/charan22-eng/Respro/blob/main/server/test/forecastCoverage.test.js">Regression tests ↗</a></footer></article>
-<article data-focus="field">
+<h2><a href="https://github.com/charan22-eng/Respro" style="color:inherit;font-weight:inherit;text-decoration:none">Respro</a></h2>
+<div class="result"><strong>11</strong><span>false alarms avoided in 100 replays</span></div>
+<p>Two pull requests can edit the same file and still merge cleanly. I built a trial merge that keeps direct conflicts separate from shared-file warnings and drops stale comparisons after a peer changes.</p>
+<details><summary>How I tested it</summary>
+<p>I replayed the parents of 100 historical Flask merges. Git reproduced 16 conflicts and 84 clean merges. The shared-file rule flagged 27 pairs, including 11 that merged cleanly. Respro matched all 100 outcomes and all 16 sets of conflicting files.</p><p>Both methods of merging use Git. Agreement on this sample measures whether Respro correctly reports textual conflicts. A clean merge can still introduce a behavioral bug.</p></details>
+<footer><a href="https://github.com/charan22-eng/Respro">Code</a><a href="https://github.com/charan22-eng/Respro/blob/main/docs/merge-benchmark.md">Replay report ↗</a><a href="https://respro-download.vercel.app/">Get Respro ↗</a></footer>
+</article>
+<article data-focus="field systems">
 <small>04 &nbsp; / &nbsp; FastAPI, Qdrant, SQLite</small>
-<h2>Permission-Aware Multi-Tenant RAG</h2>
-<p>Scoped retrieval to signed tenant, user and role claims and checked permissions before sending text to a generator. Tested 36 signed requests across three tenants. No unauthorized passage reached the simulated generator, and six empty permission cases skipped generation.</p>
-<footer><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG">Source code</a><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py">Access tests ↗</a></footer></article>
+<h2><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG" style="color:inherit;font-weight:inherit;text-decoration:none">Permission-Aware Multi-Tenant RAG</a></h2>
+<div class="result"><strong>96.67%</strong><span>Recall@5 on 60 answerable questions</span></div>
+<p>I scoped retrieval to signed tenant, user and role claims, then checked each passage against SQLite permissions before generation. A second tenant received no passages in 70 checks.</p>
+<details><summary>How I tested it</summary>
+<p>MiniLM ranked 55 references first, 58 in the top five and all 60 in the top ten. Mean reciprocal rank at 10 was 0.9328. Median authorized search took 3.417 ms on the 60-passage synthetic corpus, excluding encoding, HTTP and generation.</p><p>All 10 unanswerable questions still retrieved candidates. Ranking alone cannot tell a caller when to abstain. In separate tests, 36 signed requests across three tenants sent no unauthorized text to a simulated generator.</p></details>
+<footer><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG">Code</a><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/eval/ranking.json">Question ranks ↗</a><a href="https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py">Access tests ↗</a></footer>
+</article>
 <article data-focus="systems field">
 <small>05 &nbsp; / &nbsp; Java, Spring Boot, Kafka</small>
-<h2>API Latency Monitor</h2>
-<p>Streamed API response times to a Python service and flagged unusual observations with Isolation Forest. The dashboard shows observed anomalies. Predicting future outages would require labeled incidents and a forecast window.</p>
-<footer><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System">Source code</a><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System/actions">Verification ↗</a></footer></article>
+<h2><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System" style="color:inherit;font-weight:inherit;text-decoration:none">API Latency Monitor</a></h2>
+<div class="result"><strong>64 → 4</strong><span>false alerts on 1,200 synthetic readings</span></div>
+<p>I streamed API response times through Kafka and compared Isolation Forest with a rolling median rule and a detector that requires both to flag a slowdown.</p>
+<details><summary>How I tested it</summary>
+<p>The combined detector raised 4 false alerts instead of 64. Precision rose from 84.76% to 98.67%, while recall fell from 82.41% to 68.52%. It caught all 36 fourfold spikes but only 8 of 36 mild spikes.</p><p>The median rule alone matched the combined detector on this stream. The evaluation scores observed slow readings. It does not measure advance warning of future outages.</p></details>
+<footer><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System">Code</a><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System/blob/main/ml-service/evaluation.json">Detector results ↗</a><a href="https://github.com/charan22-eng/Api-Failure-Prediction-System/blob/main/ml-service/evaluate.py">Replay code ↗</a></footer>
+</article>
 <article data-focus="systems">
 <small>06 &nbsp; / &nbsp; TypeScript, WebRTC</small>
-<h2>Peer/Link</h2>
-<p>Transferred files directly between browsers with AES-GCM chunk encryption and a WebSocket relay fallback. A final hash check lets the receiver verify the assembled file.</p>
-<footer><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer">Source code</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer#-security-model">Security model ↗</a></footer></article>
+<h2><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer" style="color:inherit;font-weight:inherit;text-decoration:none">Peer/Link</a></h2>
+<div class="result"><strong>5 / 5</strong><span>transfer scenarios passed in Edge and Chromium</span></div>
+<p>A file could pass its hash check and still fail to download. I traced the cancellation to temporary storage cleanup and copied verified bytes into a browser-managed Blob before removing the source.</p>
+<details><summary>How I tested it</summary>
+<p>I checked downloaded bytes for a 3 MiB file and unpacked a four-entry ZIP at chunk boundaries. After disconnecting the sender, the receiver resumed at byte 16,384 and produced a matching download.</p><p>A corrupt prefix triggered a mismatch and no download. A simulated storage quota error exercised the in-memory fallback. These local browser tests leave public-network speeds and cross-device behavior unmeasured.</p></details>
+<footer><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer">Code</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts">Playwright tests ↗</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50514682738">CI run ↗</a></footer>
+</article>
 </main>
 <aside><small>COLLABORATION</small><h2>Kala Vaani</h2><p>What happens when a shopper buys from multiple artisans in one checkout? I contributed changes that split orders by seller and check inventory.</p><a href="https://github.com/Revanth-432/Kala-Vaani/pull/1">Read the merged pull request ↗</a></aside>
 <script>
