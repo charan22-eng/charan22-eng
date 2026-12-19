@@ -7,30 +7,31 @@
 <clipPath id="grid"><rect x="13" y="12" width="850" height="117"/></clipPath><style>@keyframes c2_2{0%,9.52%,100%{fill:#2b7785}9.64%,95%{fill:#30325b}}
 @keyframes c9_6{0%,17.01%,100%{fill:#ffbd6b}17.13%,95%{fill:#30325b}}
 @keyframes c10_1{0%,21.09%,100%{fill:#2b7785}21.21%,95%{fill:#30325b}}
-@keyframes c12_3{0%,23.81%,100%{fill:#ffbd6b}23.93%,95%{fill:#30325b}}
-@keyframes c12_4{0%,24.49%,100%{fill:#31b9ae}24.61%,95%{fill:#30325b}}
-@keyframes c30_0{0%,39.46%,100%{fill:#ffbd6b}39.58%,95%{fill:#30325b}}
+@keyframes c12_3{0%,23.81%,100%{fill:#31b9ae}23.93%,95%{fill:#30325b}}
+@keyframes c12_4{0%,24.49%,100%{fill:#2b7785}24.61%,95%{fill:#30325b}}
+@keyframes c30_0{0%,39.46%,100%{fill:#31b9ae}39.58%,95%{fill:#30325b}}
 @keyframes c33_5{0%,44.90%,100%{fill:#2b7785}45.02%,95%{fill:#30325b}}
 @keyframes c36_1{0%,49.66%,100%{fill:#2b7785}49.78%,95%{fill:#30325b}}
 @keyframes c38_2{0%,51.70%,100%{fill:#2b7785}51.82%,95%{fill:#30325b}}
 @keyframes c38_4{0%,53.06%,100%{fill:#2b7785}53.18%,95%{fill:#30325b}}
 @keyframes c39_2{0%,55.10%,100%{fill:#2b7785}55.22%,95%{fill:#30325b}}
-@keyframes c41_1{0%,57.14%,100%{fill:#31b9ae}57.26%,95%{fill:#30325b}}
+@keyframes c41_1{0%,57.14%,100%{fill:#2b7785}57.26%,95%{fill:#30325b}}
 @keyframes c42_0{0%,58.50%,100%{fill:#2b7785}58.62%,95%{fill:#30325b}}
 @keyframes c42_1{0%,57.82%,100%{fill:#2b7785}57.94%,95%{fill:#30325b}}
 @keyframes c43_6{0%,63.27%,100%{fill:#2b7785}63.39%,95%{fill:#30325b}}
-@keyframes c45_0{0%,68.71%,100%{fill:#60efd2}68.83%,95%{fill:#30325b}}
+@keyframes c45_0{0%,68.71%,100%{fill:#31b9ae}68.83%,95%{fill:#30325b}}
 @keyframes c45_2{0%,67.35%,100%{fill:#ffbd6b}67.47%,95%{fill:#30325b}}
 @keyframes c45_5{0%,65.31%,100%{fill:#2b7785}65.43%,95%{fill:#30325b}}
 @keyframes c48_6{0%,74.83%,100%{fill:#2b7785}74.95%,95%{fill:#30325b}}
 @keyframes c49_0{0%,79.59%,100%{fill:#2b7785}79.71%,95%{fill:#30325b}}
 @keyframes c51_3{0%,82.99%,100%{fill:#2b7785}83.11%,95%{fill:#30325b}}
-@keyframes c51_4{0%,83.67%,100%{fill:#60efd2}83.79%,95%{fill:#30325b}}
+@keyframes c51_4{0%,83.67%,100%{fill:#31b9ae}83.79%,95%{fill:#30325b}}
 @keyframes c51_5{0%,84.35%,100%{fill:#2b7785}84.47%,95%{fill:#30325b}}
 @keyframes c51_6{0%,85.03%,100%{fill:#2b7785}85.15%,95%{fill:#30325b}}
 @keyframes c52_0{0%,89.80%,100%{fill:#2b7785}89.92%,95%{fill:#30325b}}
 @keyframes c52_2{0%,88.44%,100%{fill:#ffbd6b}88.56%,95%{fill:#30325b}}
-@keyframes c52_4{0%,87.07%,100%{fill:#ffbd6b}87.19%,95%{fill:#30325b}}</style>
+@keyframes c52_4{0%,87.07%,100%{fill:#ffbd6b}87.19%,95%{fill:#30325b}}
+@keyframes c52_5{0%,86.39%,100%{fill:#ffbd6b}86.51%,95%{fill:#30325b}}</style>
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff4dd">
 <g clip-path="url(#grid)">
 <rect x="15" y="16" width="12" height="12" fill="#30325b" rx="3"/>
@@ -120,8 +121,8 @@
 <rect x="207" y="16" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="207" y="32" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="207" y="48" width="12" height="12" fill="#30325b" rx="3"/>
-<rect x="207" y="64" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c12_3 21.315s linear -3.5s infinite"/>
-<rect x="207" y="80" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c12_4 21.315s linear -3.5s infinite"/>
+<rect x="207" y="64" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c12_3 21.315s linear -3.5s infinite"/>
+<rect x="207" y="80" width="12" height="12" fill="#2b7785" rx="3" style="animation:c12_4 21.315s linear -3.5s infinite"/>
 <rect x="207" y="96" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="207" y="112" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="223" y="16" width="12" height="12" fill="#30325b" rx="3"/>
@@ -243,7 +244,7 @@
 <rect x="479" y="80" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="479" y="96" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="479" y="112" width="12" height="12" fill="#30325b" rx="3"/>
-<rect x="495" y="16" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c30_0 21.315s linear -3.5s infinite"/>
+<rect x="495" y="16" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c30_0 21.315s linear -3.5s infinite"/>
 <rect x="495" y="32" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="495" y="48" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="495" y="64" width="12" height="12" fill="#30325b" rx="3"/>
@@ -321,7 +322,7 @@
 <rect x="655" y="96" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="655" y="112" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="671" y="16" width="12" height="12" fill="#30325b" rx="3"/>
-<rect x="671" y="32" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c41_1 21.315s linear -3.5s infinite"/>
+<rect x="671" y="32" width="12" height="12" fill="#2b7785" rx="3" style="animation:c41_1 21.315s linear -3.5s infinite"/>
 <rect x="671" y="48" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="671" y="64" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="671" y="80" width="12" height="12" fill="#30325b" rx="3"/>
@@ -348,7 +349,7 @@
 <rect x="719" y="80" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="719" y="96" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="719" y="112" width="12" height="12" fill="#30325b" rx="3"/>
-<rect x="735" y="16" width="12" height="12" fill="#60efd2" rx="3" style="animation:c45_0 21.315s linear -3.5s infinite"/>
+<rect x="735" y="16" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c45_0 21.315s linear -3.5s infinite"/>
 <rect x="735" y="32" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="735" y="48" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c45_2 21.315s linear -3.5s infinite"/>
 <rect x="735" y="64" width="12" height="12" fill="#30325b" rx="3"/>
@@ -394,7 +395,7 @@
 <rect x="831" y="32" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="831" y="48" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="831" y="64" width="12" height="12" fill="#2b7785" rx="3" style="animation:c51_3 21.315s linear -3.5s infinite"/>
-<rect x="831" y="80" width="12" height="12" fill="#60efd2" rx="3" style="animation:c51_4 21.315s linear -3.5s infinite"/>
+<rect x="831" y="80" width="12" height="12" fill="#31b9ae" rx="3" style="animation:c51_4 21.315s linear -3.5s infinite"/>
 <rect x="831" y="96" width="12" height="12" fill="#2b7785" rx="3" style="animation:c51_5 21.315s linear -3.5s infinite"/>
 <rect x="831" y="112" width="12" height="12" fill="#2b7785" rx="3" style="animation:c51_6 21.315s linear -3.5s infinite"/>
 <rect x="847" y="16" width="12" height="12" fill="#2b7785" rx="3" style="animation:c52_0 21.315s linear -3.5s infinite"/>
@@ -402,7 +403,8 @@
 <rect x="847" y="48" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c52_2 21.315s linear -3.5s infinite"/>
 <rect x="847" y="64" width="12" height="12" fill="#30325b" rx="3"/>
 <rect x="847" y="80" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c52_4 21.315s linear -3.5s infinite"/>
-<rect x="847" y="96" width="12" height="12" fill="#30325b" rx="3"/>
+<rect x="847" y="96" width="12" height="12" fill="#ffbd6b" rx="3" style="animation:c52_5 21.315s linear -3.5s infinite"/>
+<rect x="847" y="112" width="12" height="12" fill="#30325b" rx="3"/>
 <g transform="translate(974 15)"><rect x="0" y="0" width="14" height="14" fill="#ff847b" rx="4"/>
 <animateTransform attributeName="transform" type="translate" values="974 15;990 15;1006 15;1022 15;1038 15;1054 15;1070 15;-162 63;-146 63;-130 63;-114 63;-98 63;-82 63;-66 63;-50 63;-34 63;-18 63;-2 63;14 63;30 63;46 63;46 47;62 47;78 47;94 47;110 47;126 47;142 47;158 47;158 63;158 79;158 95;158 111;174 111;174 95;174 79;174 63;174 47;174 31;190 31;206 31;206 47;206 63;206 79;222 79;238 79;254 79;270 79;286 79;302 79;318 79;334 79;350 79;366 79;382 79;398 79;414 79;430 79;446 79;462 79;478 79;494 79;494 63;494 47;494 31;494 15;510 15;526 15;542 15;542 31;542 47;542 63;542 79;542 95;558 95;574 95;590 95;590 79;590 63;590 47;590 31;606 31;622 31;622 47;622 63;622 79;638 79;638 63;638 47;654 47;670 47;670 31;686 31;686 15;702 15;702 31;702 47;702 63;702 79;702 95;702 111;718 111;734 111;734 95;734 79;734 63;734 47;734 31;734 15;750 15;766 15;782 15;782 31;782 47;782 63;782 79;782 95;782 111;798 111;798 95;798 79;798 63;798 47;798 31;798 15;814 15;830 15;830 31;830 47;830 63;830 79;830 95;830 111;846 111;846 95;846 79;846 63;846 47;846 31;846 15;862 15;878 15;894 15;910 15;926 15;942 15;958 15;974 15" begin="-3.5s" dur="21.315s" calcMode="discrete" repeatCount="indefinite"/></g>
 <g transform="translate(990 15)"><rect x="0" y="0" width="14" height="14" fill="#ff9666" rx="4"/>
