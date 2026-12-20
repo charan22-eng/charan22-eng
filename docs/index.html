@@ -61,10 +61,10 @@ header p{font-size:clamp(17px,1.7vw,21px)}header p:last-child{font-size:16px}
 <article data-focus="field">
 <small>02 &nbsp; / &nbsp; Python, SQLite, Primavera P6</small>
 <h2><a href="https://github.com/charan22-eng/SiteSync" style="color:inherit;font-weight:inherit;text-decoration:none">SiteSync</a></h2>
-<div class="result"><strong>67 / 77</strong><span>known schedule links recovered</span></div>
+<div class="result"><strong>72 / 77</strong><span>known schedule links recovered</span></div>
 <p>Field reports often leave out activity codes. I built a review queue for uncertain matches and an offline verifier for Primavera P6 schedules, approved reports and supporting photos.</p>
 <details><summary>How I tested it</summary>
-<p>On 120 synthetic reports, SiteSync made 67 correct recommendations and no wrong ones. It held all 43 cases that required review, plus 10 linkable reports. Precision was 100% and recall was 87.0%.</p><p>The biggest gap was language. With no ID, only 3 of 12 Hindi or mixed-language notes matched. Adding IDs to the same notes raised that to 12 of 12. That makes activity IDs a useful field to capture during onboarding.</p></details>
+<p>On 120 synthetic reports, SiteSync made 72 correct recommendations and no wrong ones. It held all 43 cases that required review, plus 5 linkable reports. Precision was 100% and recall was 93.5%.</p><p>The biggest gap was language. I added a small Hindi glossary and normalized Devanagari digits. On the same 12 examples used to refine the glossary, matches without an ID rose from 3 to 8. Planners still confirm these suggestions. Adding IDs to the same notes raised that to 12 of 12. That makes activity IDs a useful field to capture during onboarding.</p></details>
 <footer><a href="https://github.com/charan22-eng/SiteSync">Code</a><a href="https://github.com/charan22-eng/SiteSync/blob/main/samples/evaluation_results.json">Evaluation results ↗</a><a href="https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace">Try SiteSync ↗</a></footer>
 </article>
 <article data-focus="systems field">
