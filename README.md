@@ -24,7 +24,7 @@ I study Information Technology at **VNR VJIET, Hyderabad** and am seeking **soft
 | [API Latency Monitor](https://github.com/charan22-eng/Api-Failure-Prediction-System/blob/main/ml-service/evaluation.json) | On **1,200 synthetic readings**, a slowdown threshold reduced false alerts from 64 to 4. Precision reached 98.67% while recall fell to 68.52%. |
 | [Peer/Link](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts) | **Five browser tests** passed in Edge and [Chromium](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50514682738), covering downloaded bytes, ZIP contents, resume, corrupt data and storage failure. |
 
-## Selected projects
+## Project walkthroughs
 
 ### [Replayable Log Pipeline](https://github.com/charan22-eng/replayable-log-pipeline) · Rust, Kafka, OpenSearch
 
@@ -49,25 +49,11 @@ Field supervisors describe progress in diaries and spreadsheets. Planners need d
 
 Two pull requests can touch the same file and still merge cleanly. Respro runs a trial Git merge so reviewers can distinguish file overlap from a reproducible conflict and coordinate follow-up tasks.
 
-[Get Respro](https://respro-download.vercel.app/) · [Read the verification steps](https://github.com/charan22-eng/Respro#verification)
-
-### [Permission-Aware Multi-Tenant RAG](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG) · FastAPI, Qdrant, SQLite
-
-Two employees can ask the same question and have different access rights. I use signed identity claims to scope retrieval and check permissions before any passage reaches the generator. In 36 signed test requests across three tenants, no unauthorized text reached the simulated generator.
-
-[Inspect the access matrix](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG#isolation-results) · [Read the tests](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/app/test_access.py)
+[Explore 100 recorded merges](https://charan22-eng.github.io/charan22-eng/#replays) · [Get Respro](https://respro-download.vercel.app/) · [Read the verification steps](https://github.com/charan22-eng/Respro#verification)
 
 ## Collaboration
 
 In a [merged Kala Vaani pull request](https://github.com/Revanth-432/Kala-Vaani/pull/1), I fixed checkout for carts containing products from multiple sellers, split orders by seller and added inventory checks.
-
-## More projects
-
-| Project | Technical focus |
-| --- | --- |
-| [Peer/Link](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer) | Browser file transfers over WebRTC with AES-GCM chunk encryption, a relay fallback and a final hash check. |
-| [API monitoring](https://github.com/charan22-eng/Api-Failure-Prediction-System) | A Spring Boot poller streams response times through Kafka to a Python service that flags unusual latency with Isolation Forest. |
-| [TalentScope](https://github.com/charan22-eng/TalentScope-Multi-Model-Edition) | Compares seven models and highlights uncertainty and disagreement for human review. |
 
 ## Background
 
