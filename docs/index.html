@@ -55,7 +55,7 @@ header p{font-size:clamp(17px,1.7vw,21px)}header p:last-child{font-size:16px}
 <div class="result"><strong>1,730,929</strong><span>admitted events reconciled</span></div>
 <p>A parser bug can distort historical search results. I preserved raw log bytes so analysts can replay the same events with two parser versions and compare the output.</p>
 <details><summary>How I tested it</summary>
-<p>In a 15-minute run, the archive and OpenSearch each recorded the full admission count after the queue drained. The pipeline admitted 1,923 events/s against a 2,000 target. The injector skipped 69,071 requests, and search visibility p95 was 5.18 seconds.</p><p>I precompiled payload templates and added Prometheus and Grafana monitoring. In a separate eight-round benchmark, median encoding time for 100,000 payloads fell from 763.50 to 526.03 ms (31.1%). End-to-end throughput has yet to be remeasured.</p></details>
+<p>In a 15-minute run, the archive and OpenSearch each recorded the full admission count after the queue drained. The pipeline admitted 1,923 events/s against a 2,000 target. The generator skipped 69,071 of 1,800,000 scheduled requests. Another 42 completed after the window. The run missed the five-second visibility target with a p95 of 5.18 seconds across 209 observed probes.</p><p>I precompiled payload templates and added Prometheus and Grafana monitoring. In a separate eight-round benchmark, median encoding time for 100,000 payloads fell from 763.50 to 526.03 ms (31.1%). End-to-end throughput has yet to be remeasured.</p></details>
 <footer><a href="https://github.com/charan22-eng/replayable-log-pipeline">Code</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md">Benchmark audit ↗</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/monitoring.md">Monitoring guide ↗</a><a href="https://github.com/charan22-eng/replayable-log-pipeline/releases/download/v0.2.0/demo.mp4">Watch demo · 1m 55s</a></footer>
 </article>
 <article data-focus="field">
@@ -104,11 +104,11 @@ header p{font-size:clamp(17px,1.7vw,21px)}header p:last-child{font-size:16px}
 <article data-focus="systems">
 <small>06 &nbsp; / &nbsp; TypeScript, WebRTC</small>
 <h2><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer" style="color:inherit;font-weight:inherit;text-decoration:none">Peer/Link</a></h2>
-<div class="result"><strong>5 / 5</strong><span>transfer scenarios passed in Edge and Chromium</span></div>
+<div class="result"><strong>5 / 5</strong><span>loopback scenarios passed in Chromium and Firefox</span></div>
 <p>A file could pass its hash check and still fail to download. I traced the cancellation to temporary storage cleanup and copied verified bytes into a browser-managed Blob before removing the source.</p>
 <details><summary>How I tested it</summary>
 <p>I checked downloaded bytes for a 3 MiB file and unpacked a four-entry ZIP at chunk boundaries. After disconnecting the sender, the receiver resumed at byte 16,384 and produced a matching download.</p><p>A corrupt prefix triggered a mismatch and no download. A simulated storage quota error exercised the in-memory fallback. These local browser tests leave public-network speeds and cross-device behavior unmeasured.</p></details>
-<footer><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer">Code</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts">Playwright tests ↗</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50514682738">CI run ↗</a></footer>
+<footer><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer">Code</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts">Playwright tests ↗</a><a href="https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50679494392">CI run ↗</a></footer>
 </article>
 </main>
 <aside><small>COLLABORATION</small><h2>Kala Vaani</h2><p>What happens when a shopper buys from multiple artisans in one checkout? I contributed changes that split orders by seller and check inventory.</p><a href="https://github.com/Revanth-432/Kala-Vaani/pull/1">Read the merged pull request ↗</a></aside>

@@ -17,12 +17,12 @@ I study Information Technology at **VNR VJIET, Hyderabad** and am seeking **soft
 
 | Project | What I measured |
 | --- | --- |
-| [Replayable Log Pipeline](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md) | The archive and search index reconciled **1,730,929 admissions** from a 15-minute run. Precompiling templates cut median encoding time by **31.1%** in a [separate benchmark](https://github.com/charan22-eng/replayable-log-pipeline#diagnosing-generator-pressure). |
+| [Replayable Log Pipeline](https://github.com/charan22-eng/replayable-log-pipeline/blob/main/docs/benchmark-audit.md) | Archive and search counts matched **1,730,929 admissions** after a 15-minute run. Precompiling templates cut median encoding time by **31.1%** in a [separate benchmark](https://github.com/charan22-eng/replayable-log-pipeline#diagnosing-generator-pressure). |
 | [SiteSync](https://github.com/charan22-eng/SiteSync/blob/main/samples/evaluation_results.json) | On **120 synthetic reports**, the matcher recovered 72 of 77 known links with no wrong recommendations. It flagged all 43 cases requiring review. |
-| [Respro](https://github.com/charan22-eng/Respro/blob/main/docs/merge-benchmark.md) | Trial merges matched Git on **100 Flask merge replays**, identifying 16 conflicts. A shared-file rule raised 11 false alarms. |
+| [Respro](https://github.com/charan22-eng/Respro/blob/main/docs/merge-benchmark.md) | Trial merges matched Git on **130 replays** across Flask and Click, identifying 18 conflicts. A shared-file rule raised 16 false alarms. |
 | [Permission-aware RAG](https://github.com/charan22-eng/Permission-Aware-Multi-Tenant-RAG/blob/main/eval/ranking.json) | MiniLM retrieved the reference in the top five for **58 of 60** answerable questions. A second tenant received zero passages across 70 checks. |
 | [API Latency Monitor](https://github.com/charan22-eng/Api-Failure-Prediction-System/blob/main/ml-service/evaluation.json) | On **1,200 synthetic readings**, a slowdown threshold reduced false alerts from 64 to 4. Precision reached 98.67% while recall fell to 68.52%. |
-| [Peer/Link](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts) | **Five browser tests** passed in Edge and [Chromium](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50514682738), covering downloaded bytes, ZIP contents, resume, corrupt data and storage failure. |
+| [Peer/Link](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/blob/main/client/e2e/transfer.spec.ts) | **Five loopback tests** passed in [Chromium and Firefox](https://github.com/charan22-eng/Peer-to-Peer-Encrypted-File-Transfer/actions/runs/50679494392), covering downloaded bytes, ZIP contents, resume, corrupt data and storage failure. |
 
 ## Project walkthroughs
 
@@ -43,7 +43,7 @@ When a parser misreads a field, analysts need a way to correct past results. Thi
 
 Field supervisors describe progress in diaries and spreadsheets. Planners need dates against specific activities. SiteSync applies clear updates to a local schedule, routes ambiguous reports to a planner and keeps each decision linked to its source. For Hindi and mixed-language notes, supplying an activity ID improved matching from 8/12 to 12/12 in paired tests.
 
-[Try the demo](https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace) · [Walk through a sample project](https://github.com/charan22-eng/SiteSync#demonstrate-the-field-to-schedule-workflow) · [Explore the P6 integration tests](https://github.com/charan22-eng/SiteSync/blob/main/tests/test_p6_pilot.py)
+[Try the demo](https://sitesync-field-to-p6.speckledeagle16.chatgpt.site/workspace) · [Compare manual and assisted review](https://github.com/charan22-eng/SiteSync/blob/main/docs/P6_PILOT.md#compare-manual-and-assisted-review-with-a-planner) · [Walk through a sample project](https://github.com/charan22-eng/SiteSync#demonstrate-the-field-to-schedule-workflow) · [Explore the P6 integration tests](https://github.com/charan22-eng/SiteSync/blob/main/tests/test_p6_pilot.py)
 
 ### [Respro](https://github.com/charan22-eng/Respro) · Node.js, Git, PostgreSQL
 
